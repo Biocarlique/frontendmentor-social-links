@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+    html {
+        font-size: 14px;
+    }
+
+    body {
+        @apply text-base text-fm-white;
+    }
+
+    li {
+        @apply w-full bg-fm-grey-700 rounded-lg p-[0.825rem] hover:cursor-pointer hover:bg-fm-green hover:text-fm-grey-900;
+    }
+
+    li p {
+        @apply font-semibold;
+    }
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("./assets/fonts/Inter-VariableFont_slnt\,wght.ttf")
+        format("truetype");
+    font-weight: 400 700;
+    font-display: swap;
+    font-style: normal;
+}
+
+@theme {
+    --font-sans: "Inter", sans-serif;
+    --color-fm-green: hsl(75, 94%, 57%);
+    --color-fm-white: hsl(0, 0%, 100%);
+    --color-fm-grey-700: hsl(0, 0%, 20%);
+    --color-fm-grey-800: hsl(0, 0%, 12%);
+    --color-fm-grey-900: hsl(0, 0%, 8%);
+}
